@@ -1,0 +1,23 @@
+# Secrets & local environment
+.env
+
+# Airflow runtime folders
+logs/
+__pycache__/
+*.pyc
+
+# Generated Medallion output data (keep raw sample inputs only)
+data/bronze/*
+data/silver/*
+data/gold/*
+!data/bronze/.gitkeep
+!data/silver/.gitkeep
+!data/gold/.gitkeep
+
+# Scala / sbt / Spark build artifacts
+target/
+project/target/
+*.log
+derby.log
+metastore_db/
+spark-warehouse/
