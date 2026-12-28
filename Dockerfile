@@ -24,3 +24,6 @@ ENV PATH="${SPARK_HOME}/bin:${SPARK_HOME}/sbin:${PATH}"
 
 # Switch back to the non-root airflow user
 USER airflow
+
+# Install matplotlib for Gold-layer analytics charts
+RUN pip install --no-cache-dir matplotlib

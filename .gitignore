@@ -1,5 +1,6 @@
 # Secrets & local environment
 .env
+.vscode/
 
 # Airflow runtime folders
 logs/
@@ -13,7 +14,7 @@ data/gold/*
 !data/bronze/.gitkeep
 !data/silver/.gitkeep
 !data/gold/.gitkeep
-
+config/airflow.cfg
 # Scala / sbt / Spark build artifacts
 target/
 project/target/
