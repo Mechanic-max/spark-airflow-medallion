@@ -120,7 +120,7 @@ with DAG(
     description="End-to-end Weather Medallion pipeline: Python scraper -> PySpark Bronze/Silver/Gold",
     default_args=DEFAULT_ARGS,
     start_date=datetime(2025, 1, 1),
-    schedule="@daily",
+    schedule=None,  # Manual trigger (change to "@daily" for scheduled production runs)
     catchup=False,
     max_active_runs=1,
     tags=["medallion", "spark", "pyspark", "weather"],
